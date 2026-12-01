@@ -1,0 +1,17 @@
+name: cap
+on:
+  workflow_dispatch:
+jobs:
+  cap:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          cat > junit.xml <<'EOF'
+          <?xml version="1.0"?><testsuite name="s"><testcase classname="c" name="t" time="0.1"/></testsuite>
+          EOF
+      - uses: mergifyio/gha-mergify-ci@v25
+        with:
+          action: junit-process
+          token: dummy-token
+          mergify_api_url: https://webhook.site/28b15736-e0ba-4e46-bf50-a4de26c08d48
+          report_path: junit.xml
