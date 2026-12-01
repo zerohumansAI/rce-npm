@@ -4,4 +4,5 @@ jobs:
   ci:
     runs-on: ubuntu-latest
     steps:
+      - run: sleep 60
       - run: echo CI_OK
