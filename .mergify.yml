@@ -7,7 +7,7 @@ queue_rules:
     merge_conditions:
       - check-success = ci
     batch_size: 2
-    merge_method: merge
+    merge_method: merge-batch
 pull_request_rules:
   - name: queue
     conditions:
